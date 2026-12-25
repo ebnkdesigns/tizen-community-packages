@@ -5,5 +5,21 @@
   "repo": "ebnkdesigns/project-xenon",
   "source": "release",
   "branch": "main",
-  "output_name": "Xenon.tpk"
+  "assets": [
+    {
+      "match": "^com\\.projectxenon\\.tv-[0-9.]+\\.tpk$",
+      "variant": "Tizen 10+",
+      "output_name": "Xenon-Tizen10.tpk"
+    },
+    {
+      "match": "^com\\.projectxenon\\.tv-[0-9.]+-tizen8\\.tpk$",
+      "variant": "Tizen 8–9",
+      "output_name": "Xenon-Tizen8.tpk"
+    },
+    {
+      "match": "^com\\.projectxenon\\.tv-[0-9.]+-tizen55\\.tpk$",
+      "variant": "Tizen 5.5–7.0",
+      "output_name": "Xenon-Tizen55.tpk"
+    }
+  ]
 }
